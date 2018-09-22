@@ -1,0 +1,7 @@
+Welcome to the cgem-controller wiki!
+
+I'm starting with some general notes to start with.
+
+I installed cutecom on my Raspberry Pi which worked for communicating with the hand controller and allowed me to resolve several issues.
+
+
