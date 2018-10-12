@@ -8,4 +8,6 @@ The link: [AstroQuery](https://astroquery.readthedocs.io/en/latest/index.html) p
 
 How to use the simulator: [How to use the Cgem Simulator](https://github.com/steelewool/cgem-controller/wiki/Simulator)
 
+Debugging the serial interface: [Debugging with socat](https://github.com/steelewool/cgem-controller/wiki/Debugging-With-socat)
+
 
